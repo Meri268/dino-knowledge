@@ -1,0 +1,40 @@
+rules_version = '2';
+
+// Dino Knowledge: Firestore security rules
+// Paste into Firebase console → Firestore Database → Rules → Publish.
+//
+// - Each logged-in user can read and write ONLY their own users/{uid} record.
+// - The record may only hold uid, email, createdAt and lastLogin (no passwords).
+// - createdAt is set once and can never be changed.
+// - Timestamps must come from the server (no faking dates).
+// - Everything else in the database is closed.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /users/{uid} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+      function validShape() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['uid', 'email', 'createdAt', 'lastLogin'])
+          && d.uid == uid
+          && d.email == request.auth.token.email
+          && d.lastLogin == request.time;
+      }
+
+      allow read: if isOwner();
+      allow create: if isOwner() && validShape()
+        && request.resource.data.createdAt == request.time;
+      allow update: if isOwner() && validShape()
+        && request.resource.data.createdAt == resource.data.createdAt;
+      allow delete: if false;
+    }
+
+    // Deny everything else
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

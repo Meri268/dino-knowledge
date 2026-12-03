@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+.env
+.env.*
+js/firebase-config.local.js
+*service-account*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+
+# Hugging Face token (Step 7): stays on your computer only
+js/hf-config.local.js
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# Course handout (instructor's document, not part of the website)
+assignment-requirements.pdf
+
+# Raw source pictures (the site uses the cut-outs in assets/illustrations)
+Media/ilustration images/

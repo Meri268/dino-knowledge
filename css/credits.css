@@ -1,0 +1,26 @@
+/* ==========================================================
+   Image credits page (credits.html)
+   ========================================================== */
+.cr-section { max-width: 1000px; margin: 0 auto; padding: clamp(2.5rem, 6vw, 4rem) 1rem; }
+.cr-title { font-family: var(--font-display); font-weight: 400; font-size: var(--step-2); margin: 2rem 0 .4rem; }
+.cr-title:first-child { margin-top: 0; }
+.cr-count { margin: 0 0 1.2rem; font-weight: 800; color: var(--ink-soft); }
+.cr-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+}
+.cr-item {
+  display: grid; grid-template-columns: 96px 1fr; gap: 1rem; align-items: center;
+  background: #fff; border: var(--border); border-radius: 18px;
+  padding: .8rem; box-shadow: 4px 5px 0 var(--ink);
+}
+.cr-item img { width: 96px; height: 96px; object-fit: cover; border-radius: 12px; border: 2.5px solid var(--ink); background: var(--paper-2); }
+.cr-item h3 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: var(--step-1); line-height: 1.1; }
+.cr-item p { margin: .2rem 0 0; font-size: var(--step--1); overflow-wrap: anywhere; }
+.cr-links a { font-weight: 800; color: var(--cobalt); }
+.cr-list--other .cr-item img { border-radius: 50%; object-fit: contain; background: var(--paper); }
+@media (max-width: 420px) {
+  .cr-item { grid-template-columns: 72px 1fr; }
+  .cr-item img { width: 72px; height: 72px; }
+}

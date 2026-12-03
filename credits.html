@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image credits — Dino Knowledge</title>
+  <meta name="description" content="Who made the photos used in Dino Knowledge, and their licences.">
+  <meta name="theme-color" content="#a6e3d7">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gochi+Hand&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/credits.css">
+</head>
+<body>
+  <a class="skip-link" href="#credits">Skip to the credits</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="crayon-rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </svg>
+
+  <header class="topbar">
+    <a class="topbar__logo" href="index.html" aria-label="Dino Knowledge, home"><img class="topbar__mark" src="assets/icons/icon-192.png" alt="" width="48" height="48"><span class="crayon" data-crayon aria-hidden="true">Dino Knowledge</span></a>
+    <nav class="topbar__nav" aria-label="Main">
+      <a class="btn btn--sun" href="main.html">Encyclopedia</a>
+      <a class="btn btn--sky" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="c-hero cr-hero" aria-labelledby="credits-title">
+      <p class="c-hero__kicker hand">Thank you!</p>
+      <h1 class="c-hero__title crayon" id="credits-title" data-crayon>Image credits</h1>
+      <p class="c-hero__lead">The dinosaur photos come from Wikimedia Commons. Each one is shared under the licence shown, and we credit the people who made them.</p>
+    </section>
+
+    <section class="cr-section" id="credits" aria-labelledby="photos-title">
+      <h2 class="cr-title" id="photos-title">Photos</h2>
+      <p class="cr-count" data-credits-count aria-live="polite">Loading credits…</p>
+      <ul class="cr-list" data-credits></ul>
+
+      <h2 class="cr-title">Logo</h2>
+      <ul class="cr-list cr-list--other">
+        <li class="cr-item">
+          <img src="assets/icons/icon-192.png" alt="" width="96" height="96" loading="lazy">
+          <div>
+            <h3>Dino Knowledge logo</h3>
+            <p>AI-generated for this project with Higgsfield (Nano Banana 2 model).</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Dino Knowledge · DGMD 2400 · Langara · <a href="contact.html">Contact &amp; about</a></p>
+    <p>Figures are scientific estimates.</p>
+  </footer>
+
+  <script src="js/crayon.js"></script>
+  <script src="js/credits.js"></script>
+</body>
+</html>

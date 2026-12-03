@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en" class="auth-pending">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Encyclopedia — Dino Knowledge</title>
+  <meta name="description" content="The Dino Knowledge encyclopedia: every dinosaur, the timeline, big ideas, fun facts and a glossary.">
+  <meta name="theme-color" content="#a6e3d7">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gochi+Hand&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/dialog.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#dinosaurs">Skip to the dinosaurs</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="crayon-rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </svg>
+
+  <header class="topbar">
+    <a class="topbar__logo" href="index.html" aria-label="Dino Knowledge, home"><img class="topbar__mark" src="assets/icons/icon-192.png" alt="" width="48" height="48"><span class="crayon" data-crayon aria-hidden="true">Dino Knowledge</span></a>
+    <nav class="topbar__nav" aria-label="Main">
+      <a class="btn btn--sun" href="main.html" aria-current="page">Encyclopedia</a>
+      <a class="btn btn--sky" href="contact.html">Contact</a>
+      <button class="btn btn--pink" type="button" data-logout>Log out</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ====== Hero ====== -->
+    <section class="c-hero e-hero" aria-labelledby="main-title">
+      <img class="c-hero__sticker c-hero__sticker--left" src="assets/illustrations/stego-blue.png" alt="">
+      <img class="c-hero__sticker c-hero__sticker--right" src="assets/illustrations/brachio-party.png" alt="">
+      <p class="c-hero__kicker hand">Welcome, <span data-user-email>explorer</span></p>
+      <h1 class="c-hero__title crayon" id="main-title" data-crayon>The Dino Encyclopedia</h1>
+      <p class="c-hero__lead" data-tagline>Everything you wanted to know about the giants that ruled the Earth.</p>
+      <ul class="e-stats" aria-label="The museum in numbers">
+        <li><strong data-stat="dinos">18</strong> dinosaurs</li>
+        <li><strong data-stat="periods">3</strong> time periods</li>
+        <li><strong>165</strong> million years</li>
+      </ul>
+      <a class="btn btn--sun e-hero__cta" href="#dinosaurs">Browse the dinosaurs <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <!-- In-page section links -->
+    <nav class="e-subnav" aria-label="On this page">
+      <a href="#dinosaurs">Dinosaurs</a>
+      <a href="#expert">Ask the expert</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#topics">Big ideas</a>
+      <a href="#not-dinos">Not dinosaurs</a>
+      <a href="#glossary">Glossary</a>
+    </nav>
+
+    <!-- ====== Rotating fun facts ====== -->
+    <section class="facts" aria-labelledby="facts-title">
+      <h2 class="visually-hidden" id="facts-title">Fun facts</h2>
+      <p class="facts__label hand" aria-hidden="true">Fun fact!</p>
+      <p class="facts__text" data-fact aria-live="polite">Loading a fun fact…</p>
+      <div class="facts__controls">
+        <button class="facts__btn" type="button" data-fact-prev aria-label="Previous fun fact">←</button>
+        <button class="facts__btn" type="button" data-fact-pause aria-pressed="false" aria-label="Pause fun facts">❚❚</button>
+        <button class="facts__btn" type="button" data-fact-next aria-label="Next fun fact">→</button>
+      </div>
+    </section>
+
+    <!-- ====== Dinosaur cards ====== -->
+    <section class="e-section" id="dinosaurs" aria-labelledby="dinos-title">
+      <div class="e-section__head">
+        <p class="c-hero__kicker hand">Meet the herd</p>
+        <h2 class="crayon e-section__title" id="dinos-title" data-crayon>All the dinosaurs</h2>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="field toolbar__search">
+          <label for="search">Search</label>
+          <input id="search" type="search" placeholder="Try “rex”, “horned” or “Canada”" autocomplete="off" data-search>
+        </div>
+
+        <fieldset class="chips" data-filter="period">
+          <legend>Period</legend>
+          <button type="button" class="chip-btn" data-value="all" aria-pressed="true">All</button>
+          <button type="button" class="chip-btn chip-btn--sun" data-value="triassic" aria-pressed="false">Triassic</button>
+          <button type="button" class="chip-btn chip-btn--mint" data-value="jurassic" aria-pressed="false">Jurassic</button>
+          <button type="button" class="chip-btn chip-btn--pink" data-value="cretaceous" aria-pressed="false">Cretaceous</button>
+        </fieldset>
+
+        <fieldset class="chips" data-filter="diet">
+          <legend>Diet</legend>
+          <button type="button" class="chip-btn" data-value="all" aria-pressed="true">All</button>
+          <button type="button" class="chip-btn" data-value="plants" aria-pressed="false">🌿 Plant-eaters</button>
+          <button type="button" class="chip-btn" data-value="meat" aria-pressed="false">🍖 Meat-eaters</button>
+        </fieldset>
+      </div>
+
+      <p class="results-count" data-count aria-live="polite"></p>
+      <ul class="dino-grid" data-grid aria-label="Dinosaurs"></ul>
+      <div class="empty" data-empty hidden>
+        <img src="assets/illustrations/longneck-green.png" alt="" width="90">
+        <p><strong>No dinosaurs match.</strong> Try another word or clear the filters.</p>
+        <button class="btn btn--sky" type="button" data-clear>Clear filters</button>
+      </div>
+    </section>
+
+    <!-- ====== Ask the Dino Expert (Hugging Face) ====== -->
+    <section class="e-section e-section--tint" id="expert" aria-labelledby="expert-title">
+      <div class="e-section__head">
+        <p class="c-hero__kicker hand">Got a question?</p>
+        <h2 class="crayon e-section__title" id="expert-title" data-crayon>Ask the Dino Expert</h2>
+        <p class="e-section__lead">Ask about any dinosaur or prehistoric topic. For dinosaurs in this museum, the expert uses our own facts, so its numbers match the cards.</p>
+      </div>
+
+      <div class="expert">
+        <img class="expert__mascot" src="assets/illustrations/rex-green.png" alt="">
+        <div class="expert__panel">
+          <p class="expert__status" data-expert-status></p>
+          <ol class="expert__log" data-expert-log aria-live="polite" aria-label="Conversation with the Dino Expert">
+            <li class="msg msg--bot"><p>Hi! I'm the Dino Expert. Ask me anything about dinosaurs, like who was the biggest, what Triceratops ate, or how fossils form.</p></li>
+          </ol>
+          <div class="expert__suggest" aria-label="Example questions">
+            <button type="button" class="chip-btn" data-ask>Which dinosaur was the longest?</button>
+            <button type="button" class="chip-btn" data-ask>What did Spinosaurus eat?</button>
+            <button type="button" class="chip-btn" data-ask>Is Pteranodon a dinosaur?</button>
+            <button type="button" class="chip-btn" data-ask>Which dinosaurs lived in the Triassic?</button>
+            <button type="button" class="chip-btn" data-ask>How do fossils form?</button>
+          </div>
+          <form class="expert__form" data-expert-form>
+            <label class="visually-hidden" for="expert-q">Your question</label>
+            <input id="expert-q" name="q" type="text" maxlength="300" autocomplete="off" placeholder="Type your dinosaur question…" required>
+            <button class="btn btn--sun" type="submit" data-expert-send>Ask</button>
+          </form>
+          <p class="expert__note">AI answers can make mistakes. Check the cards above or the Wikipedia links. Powered by free Hugging Face Spaces (Gemma 3 by Google).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Timeline ====== -->
+    <section class="e-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="e-section__head">
+        <p class="c-hero__kicker hand">The Mesozoic Era</p>
+        <h2 class="crayon e-section__title" id="timeline-title" data-crayon>Timeline of the giants</h2>
+      </div>
+      <ol class="timeline" data-timeline></ol>
+    </section>
+
+    <!-- ====== Topics ====== -->
+    <section class="e-section e-section--tint" id="topics" aria-labelledby="topics-title">
+      <div class="e-section__head">
+        <p class="c-hero__kicker hand">Big ideas</p>
+        <h2 class="crayon e-section__title" id="topics-title" data-crayon>Things to know</h2>
+      </div>
+      <div class="topics" data-topics></div>
+    </section>
+
+    <!-- ====== Not dinosaurs ====== -->
+    <section class="e-section e-section--night" id="not-dinos" aria-labelledby="not-title">
+      <div class="e-section__head">
+        <p class="c-hero__kicker hand">Plot twist</p>
+        <h2 class="crayon e-section__title" id="not-title" data-crayon>Not dinosaurs!</h2>
+        <p class="e-section__lead">They lived at the same time and look the part, but these famous reptiles are only dinosaur cousins.</p>
+      </div>
+      <div class="not-grid" data-not-dinos></div>
+    </section>
+
+    <!-- ====== Glossary ====== -->
+    <section class="e-section" id="glossary" aria-labelledby="glossary-title">
+      <div class="e-section__head">
+        <p class="c-hero__kicker hand">Words to know</p>
+        <h2 class="crayon e-section__title" id="glossary-title" data-crayon>Dino glossary</h2>
+      </div>
+      <dl class="glossary" data-glossary></dl>
+      <p class="e-note" data-site-note></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Dino Knowledge · DGMD 2400 · Langara · <a href="contact.html">Contact &amp; about</a></p>
+    <p>Dinosaur photos: see <a href="credits.html">image credits</a>. Figures are scientific estimates.</p>
+  </footer>
+
+  <!-- Detail dialog: every field + the fun fact -->
+  <dialog class="dino-dialog" data-dialog aria-labelledby="dialog-title">
+    <button class="dino-dialog__close" type="button" data-close aria-label="Close">✕</button>
+    <figure class="dino-dialog__figure">
+      <img data-d="image" alt="">
+      <figcaption class="credit" data-d="imageCredit"></figcaption>
+    </figure>
+    <div class="dino-dialog__body">
+      <p class="dino-dialog__period" data-d="periodGroup"></p>
+      <h3 class="crayon" id="dialog-title" data-d="name"></h3>
+      <p class="dino-dialog__say" data-d="pronunciation"></p>
+      <p class="dino-dialog__meaning hand" data-d="meaning"></p>
+      <p data-d="description"></p>
+      <p class="dino-dialog__fact"><strong>Fun fact:</strong> <span data-d="funFact"></span></p>
+      <dl class="dino-dialog__stats">
+        <div><dt>Lived</dt><dd data-d="lived"></dd></div>
+        <div><dt>Diet</dt><dd data-d="diet"></dd></div>
+        <div><dt>Length</dt><dd data-d="length"></dd></div>
+        <div><dt>Height</dt><dd data-d="height"></dd></div>
+        <div><dt>Weight</dt><dd data-d="weight"></dd></div>
+        <div><dt>Found in</dt><dd data-d="location"></dd></div>
+        <div class="span-2"><dt>Discovered</dt><dd data-d="discovered"></dd></div>
+      </dl>
+      <p class="dino-dialog__more"><a data-d="wikipedia" href="#" target="_blank" rel="noopener">Read more on Wikipedia →</a></p>
+    </div>
+  </dialog>
+
+  <script src="js/crayon.js"></script>
+  <script src="js/main.js"></script>
+  <script type="module" src="js/expert.js"></script>
+  <script type="module" src="js/guard.js"></script>
+</body>
+</html>

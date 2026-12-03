@@ -1,0 +1,33 @@
+/* ==========================================================
+   Dinosaur detail dialog (home gallery + encyclopedia)
+   ========================================================== */
+.dino-dialog {
+  width: min(94vw, 860px); max-height: 92vh;
+  padding: 0; border: var(--border); border-radius: 26px;
+  background: var(--paper); color: var(--ink);
+  box-shadow: 10px 12px 0 var(--ink);
+}
+.dino-dialog[open] { display: grid; grid-template-columns: 1fr 1.1fr; animation: dialog-pop .45s var(--ease-bounce); }
+.dino-dialog::backdrop { background: rgba(22, 32, 74, .6); backdrop-filter: blur(3px); }
+.dino-dialog__figure { margin: 0; padding: 1rem; background: var(--mint); border-right: var(--border); }
+.dino-dialog__figure img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 14px; border: 2.5px solid var(--ink); }
+.dino-dialog__body { padding: 1.4rem 3.6rem 1.6rem 1.6rem; overflow: auto; min-width: 0; }
+.dino-dialog__body h3 { margin: .1rem 0; font-size: clamp(1.7rem, 1.2rem + 2vw, 2.7rem); overflow-wrap: anywhere; }
+.dino-dialog__period { margin: 0; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; font-size: var(--step--1); color: var(--ink-soft); }
+.dino-dialog__meaning { margin: 0 0 .6rem; font-size: var(--step-1); color: var(--cobalt); }
+.dino-dialog__fact { background: var(--sunflower); padding: .7rem 1rem; border-radius: 14px; border: 2.5px solid var(--ink); }
+.dino-dialog__stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem; margin: 1rem 0 0; }
+.dino-dialog__stats div { background: var(--paper-2); border-radius: 12px; padding: .4rem .7rem; }
+.dino-dialog__stats dt { font-size: .72rem; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-soft); }
+.dino-dialog__stats dd { margin: 0; font-weight: 800; }
+.dino-dialog__close {
+  position: absolute; top: .7rem; right: .7rem; z-index: 1;
+  width: 44px; height: 44px; border-radius: 50%;
+  border: var(--border); background: var(--paper); font-size: 1.1rem; font-weight: 900; cursor: pointer;
+}
+@media (max-width: 720px) {
+  .dino-dialog[open] { grid-template-columns: 1fr; }
+  .dino-dialog__figure { border-right: 0; border-bottom: var(--border); }
+}
+
+@keyframes dialog-pop { from { transform: scale(.85); opacity: 0; } }

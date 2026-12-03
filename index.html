@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dino Knowledge — Once upon a time, giants ruled the Earth</title>
+  <meta name="description" content="A storybook journey through the age of dinosaurs: from their first steps in the Triassic to the asteroid that ended it all.">
+  <meta name="theme-color" content="#e2553d">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gochi+Hand&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/dialog.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <a class="skip-link" href="#gallery">Skip to the dinosaurs</a>
+
+  <!-- Crayon texture filter: roughens the edges of headline letters -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="crayon-rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </svg>
+
+  <!-- ====== Top bar (sits inside the theatre valance) ====== -->
+  <header class="topbar">
+    <a class="topbar__logo" href="#top" aria-label="Dino Knowledge, back to top"><img class="topbar__mark" src="assets/icons/icon-192.png" alt="" width="48" height="48"><span class="crayon" data-crayon aria-hidden="true">Dino Knowledge</span></a>
+    <nav class="topbar__nav" aria-label="Main">
+      <a class="btn btn--sun" href="#gallery">Meet the dinos</a>
+      <a class="btn btn--sky" href="contact.html">Contact</a>
+      <a class="btn btn--pink" href="#join" data-topbar-auth>Log in</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ====== 1. STAGE (curtains open on scroll) ====== -->
+    <section class="stage" id="stage" aria-labelledby="stage-title">
+      <div class="stage__pin">
+        <!-- Backdrop: the prehistoric world behind the curtain -->
+        <div class="stage__world" aria-hidden="true">
+          <svg class="stage__sun" viewBox="-110 -110 220 220"><polygon class="sun-rays"/><circle r="62"/></svg>
+          <div class="stage__hills"></div>
+          <img class="prop prop--volcano" src="assets/illustrations/volcano.png" alt="">
+          <img class="actor actor--a" src="assets/illustrations/brachio-green.png" alt="">
+          <img class="actor actor--b" src="assets/illustrations/stego-blue.png" alt="">
+          <img class="actor actor--c" src="assets/illustrations/brachio-pink.png" alt="">
+          <img class="actor actor--d" src="assets/illustrations/rex-blue.png" alt="">
+          <img class="actor actor--e" src="assets/illustrations/brachio-flower.png" alt="">
+          <img class="actor actor--f" src="assets/illustrations/longneck-green.png" alt="">
+        </div>
+
+        <h1 class="stage__title" id="stage-title">
+          <span class="stage__kicker hand">A storybook of the Mesozoic</span>
+          <span class="crayon" data-crayon>Once upon a time,</span>
+          <span class="crayon" data-crayon>giants ruled the Earth</span>
+        </h1>
+
+        <div class="stage__floor" aria-hidden="true"></div>
+
+        <!-- Curtains + valance -->
+        <div class="curtain curtain--left" aria-hidden="true"></div>
+        <div class="curtain curtain--right" aria-hidden="true"></div>
+        <div class="valance" aria-hidden="true"></div>
+
+        <!-- Two hosts waiting in front of the curtain -->
+        <div class="host host--left"><img src="assets/illustrations/rex-green.png" alt="A green cartoon T. rex roaring on stage"></div>
+        <div class="host host--right"><img src="assets/illustrations/rex-red-left.png" alt="A red cartoon dinosaur roaring back"></div>
+
+        <p class="stage__hint hand" aria-hidden="true">psst… scroll to open the curtain</p>
+        <a class="btn scroll-cue" href="#origin">Scroll <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- Name marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-marquee="solid"></div>
+      <div class="marquee__track marquee__track--outline" data-marquee="outline"></div>
+    </div>
+
+    <!-- ====== 2. ORIGIN (the Earth pops in) ====== -->
+    <section class="origin" id="origin" aria-labelledby="origin-title">
+      <div class="origin__pin">
+        <div class="stars" aria-hidden="true"></div>
+        <h2 class="visually-hidden" id="origin-title">When did dinosaurs first appear?</h2>
+
+        <p class="origin__text origin__text--left">
+          <span class="origin__eyebrow hand">Chapter 1 · The beginning</span>
+          Dinosaurs first appeared early in the <mark class="chip chip--sun">Triassic</mark> period
+        </p>
+
+        <div class="origin__earth" aria-hidden="true">
+          <img class="earth" src="assets/illustrations/earth.png" alt="">
+          <img class="earth__rider" src="assets/illustrations/brachio-party.png" alt="">
+        </div>
+
+        <p class="origin__text origin__text--right">
+          (specifically between <strong>243</strong> and <strong>233.23 million years ago</strong>) during the <mark class="chip chip--mint">Mesozoic</mark> era.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====== 3. IMPACT (the asteroid) ====== -->
+    <section class="impact" id="impact" aria-labelledby="impact-title">
+      <div class="impact__pin">
+        <div class="impact__sky" aria-hidden="true"></div>
+        <div class="impact__land" aria-hidden="true">
+          <img class="grazer grazer--a" src="assets/illustrations/brachio-party.png" alt="">
+          <img class="grazer grazer--b" src="assets/illustrations/longneck-green.png" alt="">
+          <img class="grazer grazer--c" src="assets/illustrations/stego-blue.png" alt="">
+        </div>
+        <div class="embers" aria-hidden="true"></div>
+        <img class="asteroid" src="assets/illustrations/asteroid.png" alt="A cartoon asteroid trailing orange flames">
+        <div class="impact__flash" aria-hidden="true"></div>
+
+        <div class="impact__copy">
+          <span class="origin__eyebrow hand">Chapter 2 · The end</span>
+          <h2 class="impact__title" id="impact-title">
+            Then sixty-six million years ago, an asteroid more than <em>five miles wide</em> smashed into the Earth at <em>70,000 miles per hour</em>, killing off more than three-quarters of Earth’s species.
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 4. GALLERY (floating 3D cards) ====== -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery__pin">
+        <div class="gallery__head">
+          <span class="origin__eyebrow hand">Chapter 3 · The cast</span>
+          <h2 class="crayon gallery__title" id="gallery-title" data-crayon>Meet the dinosaurs</h2>
+          <p class="gallery__count" aria-live="polite"><span data-count>01</span> / <span data-total>20</span></p>
+        </div>
+
+        <div class="space" data-space>
+          <ul class="world" data-world aria-label="Dinosaur cards"></ul>
+        </div>
+
+        <p class="gallery__hint hand" aria-hidden="true">keep scrolling to fly through the herd →</p>
+      </div>
+    </section>
+
+    <!-- ====== 5. JOIN — Firebase log in / sign up ====== -->
+    <section class="join" id="join" aria-labelledby="join-title">
+      <img class="join__sticker join__sticker--a" src="assets/illustrations/longneck-pink.png" alt="">
+      <img class="join__sticker join__sticker--b" src="assets/illustrations/brachio-flower.png" alt="">
+      <div class="join__card">
+        <img class="join__logo" src="assets/logo.png" alt="Dino Knowledge logo: a green dinosaur with glasses reading a book" width="132" height="132">
+        <h2 class="crayon" id="join-title" data-crayon>Open the museum</h2>
+
+        <!-- Shown to visitors who are logged out -->
+        <div data-auth-guest>
+          <p class="join__intro" data-auth-intro>Log in or create a free account to explore every dinosaur, the timeline, the glossary and the Dino Expert.</p>
+
+          <div class="auth-switch" role="group" aria-label="Choose log in or sign up">
+            <button class="auth-switch__btn" type="button" data-mode="login" aria-pressed="true">Log in</button>
+            <button class="auth-switch__btn" type="button" data-mode="signup" aria-pressed="false">Sign up</button>
+          </div>
+
+          <form class="dino-form auth-form" data-auth-form novalidate>
+            <p class="auth-alert" data-auth-alert role="alert" hidden></p>
+
+            <div class="field">
+              <label for="auth-email">Email address</label>
+              <input id="auth-email" name="email" type="email" autocomplete="email" inputmode="email"
+                     required aria-describedby="auth-email-error">
+              <p class="field__error" id="auth-email-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="auth-password">Password</label>
+              <div class="password-wrap">
+                <input id="auth-password" name="password" type="password" autocomplete="current-password"
+                       required minlength="6" aria-describedby="auth-password-hint auth-password-error">
+                <button class="password-toggle" type="button" data-toggle-password aria-controls="auth-password" aria-pressed="false">Show</button>
+              </div>
+              <p class="field__hint" id="auth-password-hint" data-signup-only hidden>At least 6 characters.</p>
+              <p class="field__error" id="auth-password-error"></p>
+            </div>
+
+            <div class="field" data-signup-only hidden>
+              <label for="auth-confirm">Confirm password</label>
+              <input id="auth-confirm" name="confirm" type="password" autocomplete="new-password"
+                     aria-describedby="auth-confirm-error">
+              <p class="field__error" id="auth-confirm-error"></p>
+            </div>
+
+            <button class="btn btn--sun auth-submit" type="submit" data-auth-submit>Log in</button>
+            <button class="link-btn" type="button" data-forgot>Forgot your password?</button>
+          </form>
+        </div>
+
+        <!-- Shown once logged in -->
+        <div class="join__member" data-auth-member hidden>
+          <p>You're logged in as <strong data-user-email></strong>.</p>
+          <div class="join__actions">
+            <a class="btn btn--sun" href="main.html">Enter the museum <span aria-hidden="true">→</span></a>
+            <button class="btn btn--pink" type="button" data-logout>Log out</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Dino Knowledge · DGMD 2400 · Langara · <a href="contact.html">Contact &amp; about</a></p>
+    <p>Dinosaur photos: see <a href="credits.html">image credits</a>. Figures are scientific estimates.</p>
+  </footer>
+
+  <!-- Detail dialog for a dinosaur card -->
+  <dialog class="dino-dialog" data-dialog aria-labelledby="dialog-title">
+    <button class="dino-dialog__close" type="button" data-close aria-label="Close">✕</button>
+    <figure class="dino-dialog__figure">
+      <img data-d="image" alt="">
+      <figcaption class="credit" data-d="imageCredit"></figcaption>
+    </figure>
+    <div class="dino-dialog__body">
+      <p class="dino-dialog__period" data-d="period"></p>
+      <h3 class="crayon" id="dialog-title" data-d="name"></h3>
+      <p class="dino-dialog__meaning hand" data-d="meaning"></p>
+      <p data-d="description"></p>
+      <p class="dino-dialog__fact"><strong>Fun fact:</strong> <span data-d="funFact"></span></p>
+      <dl class="dino-dialog__stats">
+        <div><dt>Diet</dt><dd data-d="diet"></dd></div>
+        <div><dt>Length</dt><dd data-d="length"></dd></div>
+        <div><dt>Weight</dt><dd data-d="weight"></dd></div>
+        <div><dt>Lived</dt><dd data-d="lived"></dd></div>
+      </dl>
+    </div>
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/crayon.js"></script>
+  <script src="js/landing.js"></script>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

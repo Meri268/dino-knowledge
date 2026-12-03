@@ -1,0 +1,26 @@
+# Image credits
+
+All images from Wikimedia Commons.
+
+- **Tyrannosaurus rex** — ScottRobertAnselmo, CC BY-SA 3.0. [Source](https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg)
+- **Triceratops** — Source: Allie_Caulfield  Derivative: User:MathKnight, CC BY-SA 3.0. [Source](https://commons.wikimedia.org/wiki/File:LA-Triceratops_mount-2.jpg)
+- **Stegosaurus** — Susannah Maidment et al. &amp; Natural History Museum, London, CC BY 4.0. [Source](https://commons.wikimedia.org/wiki/File:Journal.pone.0138352.g001A.jpg)
+- **Brachiosaurus** — Matt Wedel, CC BY 3.0. [Source](https://commons.wikimedia.org/wiki/File:Brachiosaurus_mount.jpg)
+- **Velociraptor** — Eduard Solà Vázquez, CC BY 3.0. [Source](https://commons.wikimedia.org/wiki/File:Velociraptor_skeleton_white_background.jpg)
+- **Spinosaurus** — 3blindMies, CC BY-SA 4.0. [Source](https://commons.wikimedia.org/wiki/File:FSAC-KK-11888.jpg)
+- **Ankylosaurus** — Tim Evanson, CC BY-SA 2.0. [Source](https://commons.wikimedia.org/wiki/File:Ankylosaur_head_-_cast_-_Custer_County_Montana_-_Museum_of_the_Rockies_-_2013-07-08.jpg)
+- **Diplodocus** — ScottRobertAnselmo, CC BY-SA 3.0. [Source](https://commons.wikimedia.org/wiki/File:CM_Diplodocus.jpg)
+- **Allosaurus** — The_Wookies, CC BY 2.5. [Source](https://commons.wikimedia.org/wiki/File:WLA_hmns_Allosaurus_White_Background.jpg)
+- **Parasaurolophus** — Zissoudisctrucker, CC BY-SA 4.0. [Source](https://commons.wikimedia.org/wiki/File:FMNH_Parasaurolophus_fossil.jpg)
+- **Pachycephalosaurus** — IJReid, CC BY 4.0. [Source](https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_wyomingensis_ROM.jpg)
+- **Iguanodon** — Ben2, CC BY-SA 3.0. [Source](https://commons.wikimedia.org/wiki/File:Iguanodon_de_Bernissart_IRSNB_01.JPG)
+- **Archaeopteryx** — H. Raab (User: Vesta), CC BY-SA 3.0. [Source](https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_(Berlin_specimen).jpg)
+- **Argentinosaurus** — William Irvin Sellers, Lee Margetts, Rodolfo Aníbal Coria, Phillip Lars Manning, CC BY 2.5. [Source](https://commons.wikimedia.org/wiki/File:Argentinosaurus_skeleton,_PLoS_ONE.png)
+- **Coelophysis** — James St. John, CC BY 2.0. [Source](https://commons.wikimedia.org/wiki/File:Coelophysis_bauri_mount.jpg)
+- **Plateosaurus** — FunkMonk, CC BY-SA 3.0. [Source](https://commons.wikimedia.org/wiki/File:Plateosaurus_Skelett_2.jpg)
+- **Edmontosaurus** — MCDinosaurhunter, CC BY-SA 3.0. [Source](https://commons.wikimedia.org/wiki/File:Edmontosaurus_Family_Clean.png)
+- **Albertosaurus** — WehaveaTrex, CC BY-SA 4.0. [Source](https://commons.wikimedia.org/wiki/File:Albertosaurus_sarcophagus_cast.jpg)
+- **Pteranodon** — Matt Martyniuk, CC BY 3.0. [Source](https://commons.wikimedia.org/wiki/File:Pteranodon_amnh_martyniuk.jpg)
+- **Mosasaurus** — Ghedoghedo, CC BY-SA 3.0. [Source](https://commons.wikimedia.org/wiki/File:Mosasaurus_hoffmannii_-_skeleton.jpg)
+- **How did the dinosaurs go extinct?** — The original uploader was Fredrik at English Wikipedia., Public domain. [Source](https://commons.wikimedia.org/wiki/File:Impact_event.jpg)
+- **Dinosaurs in Canada** — Aacounthingy, CC BY-SA 4.0. [Source](https://commons.wikimedia.org/wiki/File:Rock_formations_in_Dinosaur_Provincial_Park_near_an_Albertan_river_-_July_2014.jpg)

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" class="auth-pending">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; About — Dino Knowledge</title>
+  <meta name="description" content="Send a message to the Dino Knowledge team and learn how this storybook dinosaur museum was made.">
+  <meta name="theme-color" content="#a6e3d7">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gochi+Hand&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <a class="skip-link" href="#contact-form">Skip to the form</a>
+
+  <!-- Crayon texture filter: roughens the edges of headline letters -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="crayon-rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </svg>
+
+  <header class="topbar">
+    <a class="topbar__logo" href="index.html" aria-label="Dino Knowledge, home"><img class="topbar__mark" src="assets/icons/icon-192.png" alt="" width="48" height="48"><span class="crayon" data-crayon aria-hidden="true">Dino Knowledge</span></a>
+    <nav class="topbar__nav" aria-label="Main">
+      <a class="btn btn--sun" href="main.html">Encyclopedia</a>
+      <a class="btn btn--sky" href="contact.html" aria-current="page">Contact</a>
+      <button class="btn btn--pink" type="button" data-logout>Log out</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ====== Hero ====== -->
+    <section class="c-hero" aria-labelledby="c-hero-title">
+      <img class="c-hero__sticker c-hero__sticker--left" src="assets/illustrations/rex-green.png" alt="">
+      <img class="c-hero__sticker c-hero__sticker--right" src="assets/illustrations/brachio-flower.png" alt="">
+      <p class="c-hero__kicker hand">Contact &amp; about</p>
+      <h1 class="c-hero__title crayon" id="c-hero-title" data-crayon>Say hello to the herd!</h1>
+      <p class="c-hero__lead">Found a fossil of a mistake, have a dino question, or just want to roar? Send us a note below.</p>
+    </section>
+
+    <!-- ====== Contact form ====== -->
+    <section class="c-contact" aria-labelledby="form-title">
+      <div class="form-card" id="contact-form">
+        <div class="form-card__inner" data-form-wrap>
+          <h2 class="form-card__title" id="form-title">Send a message</h2>
+          <p class="form-card__hint">All fields are required.</p>
+
+          <form class="dino-form" data-contact-form novalidate>
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name"
+                     required minlength="2" maxlength="60"
+                     aria-describedby="name-error">
+              <p class="field__error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" data-user-email-input
+                     required maxlength="120"
+                     aria-describedby="email-error">
+              <p class="field__error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6"
+                        required minlength="10" maxlength="1000"
+                        aria-describedby="message-count message-error"></textarea>
+              <p class="field__count" id="message-count"><span data-count>0</span> / 1000</p>
+              <p class="field__error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <!-- Spam trap: real people never see or fill this -->
+            <div class="field field--trap" aria-hidden="true">
+              <label for="website">Leave this empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn--sun form-submit" type="submit">
+              <span data-submit-label>Send message</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Success state (shown after a valid submit) -->
+        <div class="form-success" data-success hidden tabindex="-1" role="status">
+          <img class="form-success__dino" src="assets/illustrations/brachio-party.png" alt="A blue dinosaur wearing a party hat">
+          <h2 class="crayon form-success__title" data-crayon>Roar-some!</h2>
+          <p>Thanks, <strong data-success-name>friend</strong>! Your message is in. We'll reply to <strong data-success-email></strong> as soon as we can.</p>
+          <p class="form-success__note">Demo note: messages aren't emailed yet. That gets connected in a later step.</p>
+          <button class="btn btn--sky" type="button" data-reset>Send another message</button>
+        </div>
+      </div>
+
+      <div class="contact-aside">
+        <p class="contact-aside__label hand">Did you know?</p>
+        <p class="contact-aside__fact" data-fact aria-live="polite">Dinosaurs lived on every continent, including Antarctica.</p>
+        <button class="btn btn--pink" type="button" data-next-fact>Another fact</button>
+      </div>
+    </section>
+
+    <!-- ====== About the project ====== -->
+    <section class="c-about" id="about" aria-labelledby="about-title">
+      <div class="c-about__head">
+        <p class="c-hero__kicker hand">About the project</p>
+        <h2 class="crayon c-about__title" id="about-title" data-crayon>How this museum was made</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card about-card--sun">
+          <h3>What it is</h3>
+          <p><strong>Dino Knowledge</strong> is a storybook dinosaur museum for curious kids and grown-ups. It turns scattered dinosaur facts into one friendly place: who lived when, what they ate, how big they were, and why they disappeared.</p>
+        </article>
+
+        <article class="about-card about-card--mint">
+          <h3>Who made it</h3>
+          <p>Built by <strong>Phuong Phan</strong> for the AI Web Project in <strong>DGMD 2400</strong> at <strong>Langara College</strong>, using AI coding tools one small step at a time.</p>
+        </article>
+
+        <article class="about-card about-card--pink">
+          <h3>How it works</h3>
+          <ul class="tool-list">
+            <li><span class="tag">HTML · CSS · JS</span> plain code, no frameworks</li>
+            <li><span class="tag">Firebase</span> sign-up, log-in and user records</li>
+            <li><span class="tag">Hugging Face</span> the “Ask the Dino Expert” AI</li>
+            <li><span class="tag">GSAP</span> the scroll animations</li>
+            <li><span class="tag">AI coding</span> prompts for every build step</li>
+          </ul>
+        </article>
+
+        <article class="about-card about-card--sky">
+          <h3>Where the facts come from</h3>
+          <ul class="source-list" data-sources>
+            <li>Loading sources…</li>
+          </ul>
+          <p class="about-card__note" data-site-note></p>
+          <p><a href="credits.html">See every image credit and licence →</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Dino Knowledge · DGMD 2400 · Langara · <a href="index.html">Home</a></p>
+    <p>Dinosaur photos: see <a href="credits.html">image credits</a>. Figures are scientific estimates.</p>
+  </footer>
+
+  <script src="js/crayon.js"></script>
+  <script src="js/contact.js"></script>
+  <script type="module" src="js/guard.js"></script>
+</body>
+</html>
