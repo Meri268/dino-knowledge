@@ -69,6 +69,8 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h, 5rem) +
 
 /* ---------- Sections ---------- */
 .e-section { padding: clamp(3rem, 7vw, 5.5rem) clamp(1rem, 4vw, 2rem); }
+/* Every block in a section lines up in the same centred column.
+   Children below only set margin-block, so they keep this centring. */
 .e-section > * { max-width: 1200px; margin-inline: auto; }
 .e-section--tint {
   background:
@@ -117,7 +119,7 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h, 5rem) +
 .chip-btn--mint { --chip: var(--mint); }
 .chip-btn--pink { --chip: var(--bubblegum); }
 
-.results-count { margin: 1.4rem 0 1rem; font-weight: 800; color: var(--ink-soft); }
+.results-count { margin-block: clamp(1.6rem, 3vw, 2rem) clamp(1.25rem, 2vw, 1.4rem); font-weight: 800; color: var(--ink-soft); }
 
 /* ---------- Dinosaur cards ---------- */
 .dino-grid {
@@ -277,7 +279,7 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--topbar-h, 5rem) +
 .glossary {
   display: grid; gap: 1rem;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
-  margin: 0;
+  margin-block: 0;
 }
 .glossary div {
   background: #fff; border: var(--border); border-radius: 18px;
