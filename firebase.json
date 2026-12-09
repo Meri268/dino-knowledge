@@ -1,0 +1,25 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "**/.*",
+      "**/node_modules/**",
+      "**/__pycache__/**",
+      ".claude/**",
+      "js/hf-config.local.js",
+      "js/firebase-config.local.js",
+      "**/*service-account*.json",
+      "**/*firebase-adminsdk*.json",
+      "**/*.pem",
+      "**/*.key",
+      "**/*.md",
+      "assignment-requirements.pdf",
+      "firestore.rules",
+      "Media/ilustration images/**",
+      "assets/logo-original.png"
+    ],
+    "cleanUrls": false
+  }
+}

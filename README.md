@@ -3,6 +3,9 @@
 **AI Web Project · DGMD 2400 · Langara College**
 **Student:** Phuong Phan
 
+🌐 **Live site:** https://education-dinosaur.web.app
+💻 **Code:** https://github.com/Meri268/dino-knowledge
+
 A storybook-style dinosaur museum on the web. Visitors scroll through an animated story of the age of dinosaurs, create a free account, then explore an encyclopedia of 18 dinosaurs and ask an AI "Dino Expert" questions.
 
 ![Dino Knowledge logo](assets/logo.png)
@@ -44,6 +47,7 @@ Dinosaur facts online are scattered across long encyclopedia articles that are h
 | Pillow (Python) | Cutting the logo into a round badge and favicon sizes |
 | axe-core | Accessibility testing in Step 9 |
 | Git + GitHub | Version control and hosting the code |
+| Firebase Hosting | Publishing the live website at education-dinosaur.web.app |
 
 ## Hugging Face feature: "Ask the Dino Expert"
 
@@ -195,6 +199,8 @@ After the fixes, all four pages pass the axe scan with 0 violations.
 | After adding the token, the chat still said "offline" | The browser had cached the earlier "file not found". The token file is now always loaded fresh (`?v=` + time). |
 | The logo came on a white square background | Cropped to a transparent circle with Pillow and made favicon sizes. |
 | Accessibility and layout issues found in Step 9 | See the Step 9 list above. |
+| `npm install -g firebase-tools` failed with a permissions error | Ran the Firebase tools through `npx firebase-tools` instead, so no global install was needed. |
+| Publishing the whole folder could have uploaded the Hugging Face token file | Listed it (and other private or course files) under `ignore` in `firebase.json`, then checked that it returns 404 on the live site. |
 
 ## Ollama
 
@@ -223,6 +229,20 @@ Not used yet. The contact form currently shows a success message without sending
 4. **Dino Expert:** works with no setup, using free Hugging Face Spaces. Answers take about 5–10 seconds, or longer if a Space is waking up.
    - Optional, for a bigger free daily allowance: copy `js/hf-config.example.js` to `js/hf-config.local.js` and paste a fine-grained, read-only Hugging Face token into it. This file is git-ignored, so never rename it.
 5. Click **Log in** → **Sign up**, create an account, and explore the museum.
+
+### Publishing the live site (Firebase Hosting)
+
+`firebase.json` publishes the project folder and leaves out private and course files (the Hugging Face token file, `.md` files, the assignment PDF, dot-files). To publish a new version:
+
+```bash
+npx firebase-tools login
+```
+
+```bash
+npx firebase-tools deploy --only hosting
+```
+
+The site is then live at **https://education-dinosaur.web.app**. Firebase allows sign-in on its own `.web.app` address automatically. The Dino Expert works there without a token, because the token is optional and is never uploaded.
 
 ## Security notes
 

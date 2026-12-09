@@ -19,3 +19,7 @@ assignment-requirements.pdf
 
 # Raw source pictures (the site uses the cut-outs in assets/illustrations)
 Media/ilustration images/
+
+# Firebase CLI cache and logs
+.firebase/
+firebase-debug.log
